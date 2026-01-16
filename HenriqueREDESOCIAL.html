@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Perfil Teste</title>
+
+    <style>
+        .container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            border-radius: 10px;
+        }
+
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <img src="https://share.google/e7pL754PDqgjmYJPu">
+
+        <h2>@ContaTeste1</h2>
+    </div>
+
+    <h3>Seguidores</h3>
+
+    <p id="seguidores">0 seguidores</p>
+
+    <button onclick="mudar()">Seguir / Deixar de seguir</button>
+
+    <script>
+
+        var numero = 0;
+
+        function mudar() {
+
+            // alterna entre seguir e deixar de seguir
+            if (numero == 0) {
+                numero = 1;
+            } else {
+                numero = 0;
+            }
+
+            // muda o texto corretamente
+            if (numero == 1) {
+                document.getElementById("seguidores").innerHTML = "1 seguidor";
+            } else {
+                document.getElementById("seguidores").innerHTML = numero + " seguidores";
+            }
+        }
+
+    </script>
+
+</body>
+</html>
